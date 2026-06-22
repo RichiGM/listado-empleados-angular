@@ -1,0 +1,29 @@
+<div class="table-box card-shadow">
+  <table>
+    <thead>
+      <tr>
+        <th>Num</th>
+        <th>Nombre</th>
+        <th>Correo</th>
+        <th>Teléfono</th>
+        <th>Fecha Nacimiento</th>
+        <th>Sexo</th>
+        <th>Acciones</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let empleado of empleados; let i = index">
+        <td>{{ empleado.numEmpleado }}</td>
+        <td>{{ empleado.nombre }}</td>
+        <td>{{ empleado.correo }}</td>
+        <td>{{ empleado.telefono }}</td>
+        <td>{{ empleado.fechaNacimiento }}</td>
+        <td>{{ empleado.sexo }}</td>
+        <td class="acciones-celda">
+          <button (click)="editar(i)" class="btn-icon edit">Editar</button>
+          <button (click)="eliminar(i)" class="btn-icon delete">Eliminar</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>

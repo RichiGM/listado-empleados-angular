@@ -1,0 +1,54 @@
+<div class="form-box card-shadow">
+  <div class="form-header">
+    <h2>{{ modoEdicion ? 'Editar Empleado' : 'Registro de Empleado' }}</h2>
+  </div>
+
+  <form (ngSubmit)="guardarDatos()">
+    <div class="form-grid">
+      <div class="form-group">
+        <label>Num. Empleado:</label>
+        <input type="text" name="num" [(ngModel)]="numEmpleado" required />
+      </div>
+
+      <div class="form-group">
+        <label>Nombre Completo:</label>
+        <input type="text" name="nombre" [(ngModel)]="nombre" required />
+      </div>
+
+      <div class="form-group">
+        <label>Correo Electrónico:</label>
+        <input type="email" name="correo" [(ngModel)]="correo" required />
+      </div>
+
+      <div class="form-group">
+        <label>Teléfono:</label>
+        <input type="text" name="telefono" [(ngModel)]="telefono" required />
+      </div>
+
+      <div class="form-group">
+        <label>Fecha de Nacimiento:</label>
+        <input type="date" name="fecha" [(ngModel)]="fechaNacimiento" required />
+      </div>
+    </div>
+
+    <div class="form-actions">
+      <div class="radio-group">
+        <label class="radio-title">Sexo:</label>
+        <input type="radio" id="masculino" name="sexo" value="Masculino" [(ngModel)]="sexo" />
+        <label for="masculino">Masculino</label>
+
+        <input type="radio" id="femenino" name="sexo" value="Femenino" [(ngModel)]="sexo" />
+        <label for="femenino">Femenino</label>
+      </div>
+
+      <div class="buttons-container">
+        <button type="button" class="btn-cancel" *ngIf="modoEdicion" (click)="limpiarFormulario()">
+          Cancelar
+        </button>
+        <button type="submit" class="btn-primary">
+          {{ modoEdicion ? 'Actualizar' : 'Agregar' }}
+        </button>
+      </div>
+    </div>
+  </form>
+</div>

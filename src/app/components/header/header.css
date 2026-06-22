@@ -1,0 +1,21 @@
+.header-box {
+  background: linear-gradient(135deg, #b1982a 0%, #ffe711 100%);
+  color: white;
+  border-radius: 10px;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 10px rgba(151, 149, 21, 0.3);
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+.header-box .badge {
+  background-color: rgba(255, 255, 255, 0.2);
+  color: white;
+}
